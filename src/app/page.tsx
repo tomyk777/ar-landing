@@ -597,7 +597,10 @@ function Clientes() {
     { name: "Teresa Porfirio", rubro: "Instituto de Danzas", city: "Puerto Vilelas", logo: "/LogosClientes/InstitutodeDanza.png" },
     { name: "Dra. Cristina Zarratea", rubro: "Terapista", city: "Chaco", logo: "/LogosClientes/LogoTerapista.jpeg" },
     { name: "Avícola La Selección", rubro: "Productos Alimenticios", city: "Resistencia", logo: "/LogosClientes/Logo-AvicolaLaSeleccion.png" },
-    { name: "Yerman Studio", rubro: "Peluquería", city: "Resistencia", logo:"/LogosClientes/YermanEstudio_Logo.png"}
+    { name: "Yerman Studio", rubro: "Peluquería", city: "Resistencia", logo:"/LogosClientes/YermanEstudio_Logo.png"},
+    { name: "El profesor hamburguesas", rubro: "Gastronomía", city: "Resistencia", logo:"/LogosClientes/el_profesor.png"},
+    { name: "AOCA", rubro: "Eventos y Congresos", city: "Buenos Aires", logo:"/LogosClientes/aoca.png"}
+    
   ];
 
   const half = Math.ceil(clients.length / 2);
